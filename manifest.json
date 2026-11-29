@@ -1,0 +1,1 @@
+{"background":{"service_worker":"background.js"},"content_scripts":[{"js":["content.js"],"matches":["*://www.youtube.com/*","*://youtube.com/*"],"run_at":"document_start"}],"description":"ユーザースクリプト「YouTube ウィンドウフルスクリーン」からの合図で、ブラウザウィンドウをF11相当のフルスクリーンに切り替えます。","manifest_version":3,"name":"WinFS F11 Bridge","permissions":["storage"],"version":"1.0.0"}
